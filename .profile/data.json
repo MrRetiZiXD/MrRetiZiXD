@@ -1,7 +1,7 @@
 {
- "key": "1f338d5e",
+ "key": "23d46cc6",
  "stars": 0,
- "contributions": 30,
+ "contributions": 0,
  "repos": 2,
  "followers": 1,
  "languages": [
@@ -80,7 +80,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 0,
     "day": 12,
     "today": false
    }
@@ -100,8 +100,8 @@
   ]
  ],
  "streak": {
-  "current": 1,
-  "longest": 2
+  "current": 0,
+  "longest": 0
  },
  "pins": [
   {
